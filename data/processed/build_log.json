@@ -1,0 +1,14 @@
+{
+ "trips_read": 11250100,
+ "trips_kept": 11249333,
+ "station_ids_missing_coords": [
+  1,
+  360,
+  361,
+  363,
+  512,
+  652,
+  665,
+  669
+ ]
+}

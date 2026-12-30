@@ -1,0 +1,8 @@
+{
+ "observed": -0.027332982580408918,
+ "p_two_sided": 0.0884,
+ "n_perm": 5000,
+ "n_treated_areas": 13,
+ "n_areas": 42,
+ "pretrend_p": 0.07871019314956357
+}

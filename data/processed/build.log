@@ -1,0 +1,19 @@
+station coordinates
+  626 stations with coordinates
+e-scooter trips (2019 pilot)
+  710,839 scooter trips; columns: ['trip_id', 'start_time', 'end_time', 'trip_distance', 'trip_duration', 'accuracy', 'start_census_tract', 'end_census_tract', 'start_community_area_number', 'end_community_area_number', 'start_community_area_name', 'end_community_area_name', 'start_centroid_latitude', 'start_centroid_longitude', 'start_centroid_location', 'end_centroid_latitude', 'end_centroid_longitude', 'end_centroid_location', 'date']
+Divvy trips 2017-2019 (aggregated file by file)
+  Divvy_Trips_2017_Q1Q2.zip/Divvy_Trips_2017_Q1.csv: 431,691 trips (unparsed dates 0.00%)
+  Divvy_Trips_2017_Q1Q2.zip/Divvy_Trips_2017_Q2.csv: 1,119,814 trips (unparsed dates 0.00%)
+  Divvy_Trips_2017_Q3Q4.zip/Divvy_Trips_2017_Q3.csv: 1,608,270 trips (unparsed dates 0.00%)
+  Divvy_Trips_2017_Q3Q4.zip/Divvy_Trips_2017_Q4.csv: 669,239 trips (unparsed dates 0.00%)
+  Divvy_Trips_2018_Q1.zip/Divvy_Trips_2018_Q1.csv: 387,145 trips (unparsed dates 0.00%)
+  Divvy_Trips_2018_Q2.zip/Divvy_Trips_2018_Q2.csv: 1,059,681 trips (unparsed dates 0.00%)
+  Divvy_Trips_2018_Q3.zip/Divvy_Trips_2018_Q3.csv: 1,513,570 trips (unparsed dates 0.00%)
+  Divvy_Trips_2018_Q4.zip/Divvy_Trips_2018_Q4.csv: 642,686 trips (unparsed dates 0.00%)
+  Divvy_Trips_2019_Q1.zip/Divvy_Trips_2019_Q1.csv: 365,069 trips (unparsed dates 0.00%)
+  Divvy_Trips_2019_Q2.zip/Divvy_Trips_2019_Q2.csv: 1,108,163 trips (unparsed dates 0.00%)
+  Divvy_Trips_2019_Q3.zip/Divvy_Trips_2019_Q3.csv: 1,640,718 trips (unparsed dates 0.00%)
+  Divvy_Trips_2019_Q4.zip/Divvy_Trips_2019_Q4.csv: 704,054 trips (unparsed dates 0.00%)
+  11,250,100 trips; 8 station ids without coordinates; 0.01% of trips dropped for that reason
+done: 626 stations (167 inside the pilot zone), 537,657 station-days

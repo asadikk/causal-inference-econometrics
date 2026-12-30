@@ -1,0 +1,27 @@
+{
+ "n_stations": {
+  "control": 302,
+  "inside": 130,
+  "buffer": 69
+ },
+ "n_station_days": 366732,
+ "summer_trips_by_group_year": {
+  "buffer": {
+   "2017": 356825,
+   "2018": 364780,
+   "2019": 366771
+  },
+  "control": {
+   "2017": 1382579,
+   "2018": 1242380,
+   "2019": 1334655
+  },
+  "inside": {
+   "2017": 320969,
+   "2018": 313629,
+   "2019": 322159
+  }
+ },
+ "scooter_trips_total": 710839,
+ "scooter_trips_pilot_window": 710833
+}
