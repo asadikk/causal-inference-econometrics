@@ -22,10 +22,11 @@ The obvious comparison, stations inside versus outside the zone, has a problem. 
 
 The study uses a **triple difference**. Each station's own calendar-week and weekday profile is learned from 2017–2018, and the effect is 2019's departure from that profile at inside stations, relative to the same departure at control stations:
 
-$$
-\log(1+y_{st}) = \beta_1\,\mathrm{In}_s\mathrm{Pilot}_t + \beta_2\,\mathrm{In}_s\mathrm{Post}_t
-+ \alpha_{s,\text{week}} + \delta_{s,\text{weekday}} + \lambda_{s,\text{year}} + \tau_{\text{date}} + \varepsilon_{st}
-$$
+```math
+\log(1+y_{st}) = \beta_1 (\mathrm{In}_s \times \mathrm{Pilot}_t) + \beta_2 (\mathrm{In}_s \times \mathrm{Post}_t) + \alpha_{s,\mathrm{week}} + \delta_{s,\mathrm{weekday}} + \lambda_{s,\mathrm{year}} + \tau_t + \varepsilon_{st}
+```
+
+Here $y_{st}$ is the number of trips starting at station $s$ on day $t$, and $\beta_1$ is the effect during the pilot at stations inside the zone. The $\alpha$, $\delta$ and $\lambda$ terms are each station's own calendar-week, weekday and year effects, $\tau_t$ is a citywide effect for each date, and $\varepsilon_{st}$ is the error.
 
 $\beta_2$ covers October 16 to November 30, after the scooters were removed. If scooters caused the decline, it should disappear then, which makes $\beta_2$ a **reversal test**.
 
