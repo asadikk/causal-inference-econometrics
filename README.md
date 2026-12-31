@@ -1,6 +1,6 @@
 # Did E-Scooters Take Riders from Divvy? Re-estimating Chicago's 2019 Pilot
 
-A causal-inference study of whether Chicago's 2019 shared e-scooter pilot reduced ridership on Divvy, the city's docked bike share. Published studies of this pilot report Divvy losses of 7.6% to 10.2%. This project re-estimates the effect on 11.25 million Divvy trips, with a design that removes a seasonal confound the earlier estimates did not account for. The answer is about **3%**, roughly half the published figure.
+A causal-inference study of whether Chicago's 2019 shared e-scooter pilot reduced ridership on Divvy, the city's docked bike share. Published studies of this pilot report Divvy losses of 7.6% to 10.2%. This project re-estimates the effect on 11.25 million Divvy trips, with a design that removes a seasonal confound the earlier estimates did not account for. The answer is about **3%**, roughly half the published figure. 
 
 [Read the technical report (PDF)](<assets/report.pdf>)
 
